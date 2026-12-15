@@ -1,0 +1,205 @@
+{
+  "type": "object",
+  "properties": {
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "audit_id": {
+            "type": "string"
+          },
+          "processing_status": {
+            "type": "string",
+            "enum": [
+              "ok",
+              "input_invalid"
+            ]
+          },
+          "semantic_verdict": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "applicable",
+              "not_applicable",
+              "rule_dependent",
+              "undetermined",
+              null
+            ]
+          },
+          "evidence_sufficiency": {
+            "type": "string",
+            "enum": [
+              "sufficient",
+              "insufficient"
+            ]
+          },
+          "dimensions": {
+            "type": "object",
+            "properties": {
+              "concept_fit": {
+                "type": "object",
+                "properties": {
+                  "rating": {
+                    "type": "string",
+                    "enum": [
+                      "supported",
+                      "partial",
+                      "not_supported",
+                      "undetermined"
+                    ]
+                  }
+                },
+                "required": [
+                  "rating"
+                ],
+                "additionalProperties": false
+              },
+              "evidence_grounding": {
+                "type": "object",
+                "properties": {
+                  "rating": {
+                    "type": "string",
+                    "enum": [
+                      "supported",
+                      "partial",
+                      "not_supported",
+                      "undetermined"
+                    ]
+                  }
+                },
+                "required": [
+                  "rating"
+                ],
+                "additionalProperties": false
+              },
+              "context_alignment": {
+                "type": "object",
+                "properties": {
+                  "rating": {
+                    "type": "string",
+                    "enum": [
+                      "supported",
+                      "partial",
+                      "not_supported",
+                      "undetermined"
+                    ]
+                  }
+                },
+                "required": [
+                  "rating"
+                ],
+                "additionalProperties": false
+              },
+              "concept_distinction": {
+                "type": "object",
+                "properties": {
+                  "rating": {
+                    "type": "string",
+                    "enum": [
+                      "supported",
+                      "partial",
+                      "not_supported",
+                      "undetermined"
+                    ]
+                  }
+                },
+                "required": [
+                  "rating"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "concept_fit",
+              "evidence_grounding",
+              "context_alignment",
+              "concept_distinction"
+            ],
+            "additionalProperties": false
+          },
+          "perspectives": {
+            "type": "object",
+            "properties": {
+              "theory": {
+                "type": "object",
+                "properties": {
+                  "verdict": {
+                    "type": "string",
+                    "enum": [
+                      "applicable",
+                      "not_applicable",
+                      "rule_dependent",
+                      "undetermined"
+                    ]
+                  },
+                  "rationale": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "verdict",
+                  "rationale"
+                ],
+                "additionalProperties": false
+              },
+              "label_characteristics": {
+                "type": "object",
+                "properties": {
+                  "verdict": {
+                    "type": "string",
+                    "enum": [
+                      "applicable",
+                      "not_applicable",
+                      "rule_dependent",
+                      "undetermined"
+                    ]
+                  },
+                  "rationale": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "verdict",
+                  "rationale"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "theory",
+              "label_characteristics"
+            ],
+            "additionalProperties": false
+          },
+          "concise_rationale": {
+            "type": "string"
+          },
+          "evidence_turn_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "audit_id",
+          "processing_status",
+          "semantic_verdict",
+          "evidence_sufficiency",
+          "dimensions",
+          "perspectives",
+          "concise_rationale",
+          "evidence_turn_ids"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "items"
+  ],
+  "additionalProperties": false
+}

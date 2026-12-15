@@ -1,0 +1,232 @@
+{
+  "context_policy": "full_session_retrospective",
+  "rubric_version": "integrated_theory_characteristics_20261016_v2_4",
+  "contract_version": "integrated-2.3.0",
+  "label_cards": [
+    {
+      "theory_construct": "상담 과정과 활동의 틀 형성",
+      "observation_focus": "현재 발화가 상담의 순서·활동 전환, 일정 협의 또는 관계·정보사용 경계를 실제 설정·안내·유지하는 기능을 살핀다. 각 하위 기능에 사용한 문헌을 구분한다.",
+      "distinction_focus": "문제 내용에 관한 정보와 운영 틀의 설정을 구분한다.",
+      "scope_limits": "CBT 자료는 회기 진행의 일부를, BACP_TIMING_2015는 상담 빈도·시점 협의를, BACP_ETHICS_2018은 조건 합의·경계·기간·종료 및 비밀보장을 다룬다. 내담자의 가능 시간 답변·단순 동의를 발화 라벨로 포함하는 기준은 연구 채택 운영 기준이다. 사용한 판정 경로의 문헌 범위와 다른 미사용 기능의 한계를 구분한다.",
+      "source_ids": [
+        "KIM_INTERVIEW_2024",
+        "CBT_TIP34",
+        "BACP_TIMING_2015",
+        "BACP_ETHICS_2018"
+      ],
+      "mapping_status": "partial_mapping",
+      "rules": [
+        {
+          "rule_id": "structuring:THEORY",
+          "kind": "THEORY",
+          "text": "상담 과정과 활동의 틀 형성"
+        },
+        {
+          "rule_id": "structuring:SCOPE",
+          "kind": "SCOPE",
+          "text": "CBT 자료는 회기 진행의 일부를, BACP_TIMING_2015는 상담 빈도·시점 협의를, BACP_ETHICS_2018은 조건 합의·경계·기간·종료 및 비밀보장을 다룬다. 내담자의 가능 시간 답변·단순 동의를 발화 라벨로 포함하는 기준은 연구 채택 운영 기준이다. 사용한 판정 경로의 문헌 범위와 다른 미사용 기능의 한계를 구분한다."
+        },
+        {
+          "rule_id": "structuring:DEF",
+          "kind": "DEF",
+          "text": "상담의 시작·종료·활동 전환, 목적·순서·역할, 상담 일정 또는 비밀보장·자료 처리·관계 경계를 현재 설정하거나 유지하는 기능. JudgmentPaths에 명시한 독립 충분 경로 중 하나가 성립하고 해당 경로의 필수조건·배제조건을 충족하면 포함한다."
+        },
+        {
+          "rule_id": "structuring:INC",
+          "kind": "INC",
+          "text": "현재 상담의 시간 제안·변경·정기 일정 합의·재확인, 내담자의 가능 시간 답변도 현재 발화 자체가 운영 틀을 협의·유지하면 포함한다. 짧은 동의는 무엇을 승인하는지와 현재의 틀 확인 기능이 명확할 때만 포함한다. 예약의 최종 확정을 공통 필수조건으로 요구하지 않는다."
+        },
+        {
+          "rule_id": "structuring:EXC",
+          "kind": "EXC",
+          "text": "상담 외 일상 시각·약속·과거 일정의 단순 언급, 운영 기능이 없는 인사, 대상을 확인할 수 없는 짧은 수락에는 선행 발화의 라벨을 복사하지 않는다. 의미를 복원하지 못하면 undetermined이다. 설명된 대상·기능이 명확하나 정의를 충족하지 않으면 not_applicable이다."
+        },
+        {
+          "rule_id": "structuring:CTX",
+          "kind": "CTX",
+          "text": "상담사·내담자 모두 현재 발화가 수행하는 상담 운영 기능으로 판단한다. 내담자 가능 시간 답변·재확인도 포함할 수 있다는 것은 이번 연구의 채택 기준이며 원주석 기준 확인을 뜻하지 않는다. 후속 발화는 지시 대상·응답 의미를 명료화할 수 있지만 새 경험·실행을 현재에 소급하지 않는다. 실제로 인용한 후속 발화 ID를 기록한다."
+        },
+        {
+          "rule_id": "structuring:DOMAIN",
+          "kind": "DOMAIN",
+          "text": "정의에 명시된 대상과 범위에 따름; 질환군에 따른 일괄 제외 없음."
+        },
+        {
+          "rule_id": "structuring:ADJ",
+          "kind": "ADJ",
+          "text": "process_feedback;information_provision"
+        },
+        {
+          "rule_id": "structuring:ATTR_FUNCTION",
+          "kind": "ATTR",
+          "text": "경험 보고의 귀속 심사는 적용되지 않는다. 현재 발화가 이 라벨의 개입·운영 기능 자체를 수행하는지 확인한다. 질문이라는 형식만으로 배제하지 않으며 다른 화자의 선행 기능을 복사하지 않는다. 상담 일정에 대한 내담자의 가능 시간·재확인 답변은 현재의 일정 협의 기능이 확인될 때 채택 정의에 포함한다."
+        },
+        {
+          "rule_id": "structuring:PATH_SESSION_FLOW",
+          "kind": "PATH",
+          "text": "subfunction: 회기 시작·종료·순서·전환\npath_type: independent_sufficient\nmandatory_conditions: 현재 발화의 대상이 상담 운영 틀이며 안내·설정·유지 기능이 확인되어야 한다.\nsufficient_conditions: 상담의 시작·종료·목적·역할·순서·활동 전환 중 하나를 실제 안내하거나 설정·유지한다. 이 경로의 기능 하나로 충분하며 일정 확정은 필수가 아니다.\nexclusion_conditions: 상담 운영 기능 없는 일상 인사·과거 일화·단순 명칭만은 배제한다."
+        },
+        {
+          "rule_id": "structuring:PATH_SCHEDULE",
+          "kind": "PATH",
+          "text": "subfunction: 상담 시간·빈도 협의\npath_type: independent_sufficient\nmandatory_conditions: 현재 대화의 대상이 상담 일정이며 현재 발화가 그 틀의 설정·조정·유지에 직접 기여해야 한다.\nsufficient_conditions: 상담 시간 제안·변경, 정기 시간 합의, 일정 재확인 또는 가능 시간 답변을 포함한다. 짧은 동의는 승인 대상과 일정 확인 기능이 명확할 때만 포함한다. 최종 예약 확정은 필수가 아니다.\nexclusion_conditions: 상담 외 약속·일상 시각·과거 일정의 단순 언급과 대상을 확인할 수 없는 동의는 이 경로로 포함하지 않는다. 의미 복원 불가와 명확한 비성립을 구분한다."
+        },
+        {
+          "rule_id": "structuring:PATH_BOUNDARIES",
+          "kind": "PATH",
+          "text": "subfunction: 비밀보장·자료 사용·관계 경계\npath_type: independent_sufficient\nmandatory_conditions: 현재 발화가 상담 관계 또는 상담 자료의 취급 범위를 실제 안내·합의·유지해야 한다.\nsufficient_conditions: 비밀보장, 기록·자료 공개와 사용 범위 또는 상담의 전문적 관계 경계 중 하나를 실제 설명·설정·유지한다.\nexclusion_conditions: 상담 운영과 무관한 개인정보·관계 언급 또는 단순 명칭 나열은 배제한다."
+        }
+      ],
+      "label_characteristics": {
+        "operational_definition": "상담의 시작·종료·활동 전환, 목적·순서·역할, 상담 일정 또는 비밀보장·자료 처리·관계 경계를 현재 설정하거나 유지하는 기능. JudgmentPaths에 명시한 독립 충분 경로 중 하나가 성립하고 해당 경로의 필수조건·배제조건을 충족하면 포함한다.",
+        "inclusion_cues": "현재 상담의 시간 제안·변경·정기 일정 합의·재확인, 내담자의 가능 시간 답변도 현재 발화 자체가 운영 틀을 협의·유지하면 포함한다. 짧은 동의는 무엇을 승인하는지와 현재의 틀 확인 기능이 명확할 때만 포함한다. 예약의 최종 확정을 공통 필수조건으로 요구하지 않는다.",
+        "exclusion_cues": "상담 외 일상 시각·약속·과거 일정의 단순 언급, 운영 기능이 없는 인사, 대상을 확인할 수 없는 짧은 수락에는 선행 발화의 라벨을 복사하지 않는다. 의미를 복원하지 못하면 undetermined이다. 설명된 대상·기능이 명확하나 정의를 충족하지 않으면 not_applicable이다.",
+        "speaker_context": "상담사·내담자 모두 현재 발화가 수행하는 상담 운영 기능으로 판단한다. 내담자 가능 시간 답변·재확인도 포함할 수 있다는 것은 이번 연구의 채택 기준이며 원주석 기준 확인을 뜻하지 않는다. 후속 발화는 지시 대상·응답 의미를 명료화할 수 있지만 새 경험·실행을 현재에 소급하지 않는다. 실제로 인용한 후속 발화 ID를 기록한다.",
+        "adjacent_labels": "process_feedback;information_provision",
+        "domain_scope": "정의에 명시된 대상과 범위에 따름; 질환군에 따른 일괄 제외 없음."
+      },
+      "attribution_rules": [
+        {
+          "rule_id": "structuring:ATTR_FUNCTION",
+          "utterance_functions": [
+            "direct_report",
+            "explicit_confirmation",
+            "restatement",
+            "question",
+            "hypothesis",
+            "general_explanation",
+            "mixed",
+            "other"
+          ],
+          "attribution_policy": "not_applicable",
+          "condition": "경험 보고의 귀속 심사는 적용되지 않는다. 현재 발화가 이 라벨의 개입·운영 기능 자체를 수행하는지 확인한다. 질문이라는 형식만으로 배제하지 않으며 다른 화자의 선행 기능을 복사하지 않는다. 상담 일정에 대한 내담자의 가능 시간·재확인 답변은 현재의 일정 협의 기능이 확인될 때 채택 정의에 포함한다."
+        }
+      ],
+      "judgment_paths": [
+        {
+          "path_id": "structuring:PATH_SESSION_FLOW",
+          "subfunction": "회기 시작·종료·순서·전환",
+          "path_type": "independent_sufficient",
+          "mandatory_conditions": "현재 발화의 대상이 상담 운영 틀이며 안내·설정·유지 기능이 확인되어야 한다.",
+          "sufficient_conditions": "상담의 시작·종료·목적·역할·순서·활동 전환 중 하나를 실제 안내하거나 설정·유지한다. 이 경로의 기능 하나로 충분하며 일정 확정은 필수가 아니다.",
+          "exclusion_conditions": "상담 운영 기능 없는 일상 인사·과거 일화·단순 명칭만은 배제한다.",
+          "source_ids": [
+            "KIM_INTERVIEW_2024",
+            "CBT_TIP34",
+            "BACP_ETHICS_2018"
+          ]
+        },
+        {
+          "path_id": "structuring:PATH_SCHEDULE",
+          "subfunction": "상담 시간·빈도 협의",
+          "path_type": "independent_sufficient",
+          "mandatory_conditions": "현재 대화의 대상이 상담 일정이며 현재 발화가 그 틀의 설정·조정·유지에 직접 기여해야 한다.",
+          "sufficient_conditions": "상담 시간 제안·변경, 정기 시간 합의, 일정 재확인 또는 가능 시간 답변을 포함한다. 짧은 동의는 승인 대상과 일정 확인 기능이 명확할 때만 포함한다. 최종 예약 확정은 필수가 아니다.",
+          "exclusion_conditions": "상담 외 약속·일상 시각·과거 일정의 단순 언급과 대상을 확인할 수 없는 동의는 이 경로로 포함하지 않는다. 의미 복원 불가와 명확한 비성립을 구분한다.",
+          "source_ids": [
+            "BACP_TIMING_2015"
+          ]
+        },
+        {
+          "path_id": "structuring:PATH_BOUNDARIES",
+          "subfunction": "비밀보장·자료 사용·관계 경계",
+          "path_type": "independent_sufficient",
+          "mandatory_conditions": "현재 발화가 상담 관계 또는 상담 자료의 취급 범위를 실제 안내·합의·유지해야 한다.",
+          "sufficient_conditions": "비밀보장, 기록·자료 공개와 사용 범위 또는 상담의 전문적 관계 경계 중 하나를 실제 설명·설정·유지한다.",
+          "exclusion_conditions": "상담 운영과 무관한 개인정보·관계 언급 또는 단순 명칭 나열은 배제한다.",
+          "source_ids": [
+            "BACP_ETHICS_2018"
+          ]
+        }
+      ],
+      "label_id": "structuring",
+      "name": "구조화",
+      "factor_id": "intervention_factor",
+      "temporal_stage_required": false
+    }
+  ],
+  "reference_cards": [
+    {
+      "source_id": "CBT_TIP34",
+      "title": "TIP 34, Chapter 4: Brief Cognitive-Behavioral Therapy",
+      "organization": "SAMHSA",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK64948/",
+      "locator": "Cognitive-behavioral approaches; session structure; homework",
+      "source_summary": "인지행동 접근은 해석·정서·행동의 연결을 살피며 기능 분석, 대처기술과 과제를 활용한다.",
+      "source_limitations": "공식 장의 검색 색인 발췌만 확인했다. 물질사용 치료의 개괄이며 상담 운영의 모든 경계 규칙 또는 개입 효과를 입증하는 자료는 아니다.",
+      "access_status": "search_excerpt",
+      "source_role": "concept",
+      "checked_on": "2026-10-07"
+    },
+    {
+      "source_id": "BACP_TIMING_2015",
+      "title": "The contribution of private practice counselling",
+      "organization": "BACP",
+      "url": "https://www.bacp.co.uk/media/1945/bacp-private-practice-contribution-of-private-practice-counselling.pdf",
+      "locator": "PDF p.3, Choice of timing, 첫 문단",
+      "source_summary": "상담의 빈도와 시점은 내담자와 상담사가 협의할 수 있다.",
+      "source_limitations": "영국 민간상담의 서비스 운영 안내이다. 개별 발화의 구조화 라벨, 가능 시간 답변·단순 동의의 귀속 기준 및 한국 원주석 기준을 직접 검증하지 않는다.",
+      "access_status": "page_read",
+      "source_role": "concept",
+      "checked_on": "2026-10-12"
+    },
+    {
+      "source_id": "BACP_ETHICS_2018",
+      "title": "Ethical Framework for the Counselling Professions (2018)",
+      "organization": "BACP",
+      "url": "https://www.bacp.co.uk/events-and-resources/ethics-and-standards/ethical-framework-for-the-counselling-professions/",
+      "locator": "2018 Framework, Good practice 31a–e, 33, 38–40, 55b/d",
+      "source_summary": "상담 조건의 합의·변경 기록, 전문적 관계 경계, 회기 기간·횟수 제한과 종료·중단 안내, 비밀보장과 정보사용 범위 안내를 다룬다.",
+      "source_limitations": "2018 영국 상담 윤리 문서의 확인 범위이다. 한국 데이터셋의 발화 단위 라벨 정의나 내담자 응답의 포함 기준을 직접 검증하지 않는다.",
+      "access_status": "page_read",
+      "source_role": "concept",
+      "checked_on": "2026-10-12"
+    },
+    {
+      "source_id": "KIM_INTERVIEW_2024",
+      "title": "김환, 이장호. (2024). 상담면접의 기초: 마음을 성장시키는 대화 (2판).",
+      "organization": "학지사",
+      "url": "https://www.hakjisa.co.kr/subpage.html?bidx=5993&page=book_book_info",
+      "locator": "제5장 면담기법; 제9장 구조화; 제11장 목표 설정; 제12장 통찰과 행동 변화",
+      "source_summary": "기본 상담면접 참고문헌. 인정·격려, 재진술·반영·명료화, 구조화, 상담 목표, 통찰과 행동 변화의 영역을 다룬다.",
+      "source_limitations": "서지·목차를 확인한 범위의 연결이다. 세부 포함·배제·문맥 조건은 연구 운영정의이며 교재 본문의 직접 인용이나 저자의 검토·승인을 뜻하지 않는다.",
+      "access_status": "page_read",
+      "source_role": "concept",
+      "checked_on": "2026-10-16"
+    }
+  ],
+  "dialogue": [
+    {
+      "turn_id": "T1",
+      "speaker": "상담자",
+      "text": "이번 주 독서 모임은 언제 열리나요?"
+    },
+    {
+      "turn_id": "T2",
+      "speaker": "내담자",
+      "text": "목요일 오후 세 시요."
+    },
+    {
+      "turn_id": "T3",
+      "speaker": "상담자",
+      "text": "그럼 다음 주 상담은 언제 오시기 편하세요?"
+    },
+    {
+      "turn_id": "T4",
+      "speaker": "내담자",
+      "text": "목요일 오후 세 시요."
+    }
+  ],
+  "targets": [
+    {
+      "audit_id": "000000000000000000000002",
+      "target_turn_id": "T2",
+      "label_id": "structuring"
+    },
+    {
+      "audit_id": "000000000000000000000004",
+      "target_turn_id": "T4",
+      "label_id": "structuring"
+    }
+  ]
+}

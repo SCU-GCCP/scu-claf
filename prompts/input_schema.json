@@ -1,0 +1,599 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SCU-CLAF | 재구성한 초기 판정 입력",
+  "description": "공개판의 입력 예시를 설명하는 문서용 스키마. 원 연구에서 API에 전달한 파일이 아니다. 카드 선택의 정확성 및 ID 간 참조 관계는 별도 확인한다.",
+  "type": "object",
+  "properties": {
+    "context_policy": {
+      "const": "full_session_retrospective"
+    },
+    "rubric_version": {
+      "const": "integrated_theory_characteristics_20261016_v2_4"
+    },
+    "contract_version": {
+      "const": "integrated-2.3.0"
+    },
+    "label_cards": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/labelCard"
+      },
+      "uniqueItems": true
+    },
+    "reference_cards": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/referenceCard"
+      },
+      "uniqueItems": true
+    },
+    "dialogue": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "properties": {
+          "turn_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "speaker": {
+            "type": "string",
+            "minLength": 1
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "turn_id",
+          "speaker",
+          "text"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "targets": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "properties": {
+          "audit_id": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{24}$"
+          },
+          "target_turn_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "label_id": {
+            "type": "string",
+            "enum": [
+              "sympathy_support",
+              "clarification_reflection",
+              "cognitive_restructuring",
+              "information_provision",
+              "goal_setting",
+              "process_feedback",
+              "behavioral_intervention",
+              "task_assignment",
+              "training_of_coping_skills",
+              "emotional_regulation_education_training",
+              "structuring",
+              "motivation_for_change",
+              "emotional_change",
+              "cognitive_change",
+              "behavioral_change",
+              "acceptance_change",
+              "enhancement_of_motivation",
+              "depressive_mood",
+              "worthlessness",
+              "guilt",
+              "impaired_cognition",
+              "suicidal",
+              "anhedonia",
+              "psychomotor_changes",
+              "weight_appetite",
+              "sleep_disturbance",
+              "fatigue",
+              "anxiety_mood",
+              "perceived_loss_of_control",
+              "anxiety_control",
+              "concentration",
+              "avoidance",
+              "physical_symptoms",
+              "irritability",
+              "loss_of_control",
+              "craving",
+              "tolerance",
+              "withdrawal",
+              "salience",
+              "resource_investment",
+              "daily_functioning",
+              "social_problems",
+              "negative_consequences",
+              "trauma_experience",
+              "negative_self-image",
+              "emotional_regulation",
+              "irrational_beliefs",
+              "coping",
+              "lifestyle",
+              "family_history",
+              "underlying_physical_condition",
+              "history_of_mental_illness",
+              "stressful_event",
+              "social_support",
+              "social_resources",
+              "reward_sensitivity",
+              "self_management",
+              "social_norms",
+              "accepting_attitude",
+              "opportunity"
+            ]
+          }
+        },
+        "required": [
+          "audit_id",
+          "target_turn_id",
+          "label_id"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "context_policy",
+    "rubric_version",
+    "contract_version",
+    "label_cards",
+    "reference_cards",
+    "dialogue",
+    "targets"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "labelCard": {
+      "type": "object",
+      "properties": {
+        "theory_construct": {
+          "type": "string",
+          "minLength": 1
+        },
+        "observation_focus": {
+          "type": "string",
+          "minLength": 1
+        },
+        "distinction_focus": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scope_limits": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "enum": [
+              "MI_TIP35",
+              "CBT_TIP34",
+              "ACT_ACBS",
+              "WHO_STRESS",
+              "NIMH_DEP",
+              "NIMH_GAD",
+              "NIMH_PANIC",
+              "NIMH_SOCIAL",
+              "NIMH_PTSD",
+              "NIAAA_AUD",
+              "WHO_GAMBLING",
+              "WHO_DETERMINANTS",
+              "BACP_TIMING_2015",
+              "BACP_ETHICS_2018",
+              "KIM_INTERVIEW_2024",
+              "DSM5TR_2022"
+            ]
+          },
+          "uniqueItems": true
+        },
+        "mapping_status": {
+          "type": "string",
+          "enum": [
+            "partial_mapping",
+            "direct_concept"
+          ]
+        },
+        "rules": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/rule"
+          }
+        },
+        "label_characteristics": {
+          "$ref": "#/$defs/characteristics"
+        },
+        "attribution_rules": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/attribution"
+          }
+        },
+        "judgment_paths": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/path"
+          }
+        },
+        "label_id": {
+          "type": "string",
+          "enum": [
+            "sympathy_support",
+            "clarification_reflection",
+            "cognitive_restructuring",
+            "information_provision",
+            "goal_setting",
+            "process_feedback",
+            "behavioral_intervention",
+            "task_assignment",
+            "training_of_coping_skills",
+            "emotional_regulation_education_training",
+            "structuring",
+            "motivation_for_change",
+            "emotional_change",
+            "cognitive_change",
+            "behavioral_change",
+            "acceptance_change",
+            "enhancement_of_motivation",
+            "depressive_mood",
+            "worthlessness",
+            "guilt",
+            "impaired_cognition",
+            "suicidal",
+            "anhedonia",
+            "psychomotor_changes",
+            "weight_appetite",
+            "sleep_disturbance",
+            "fatigue",
+            "anxiety_mood",
+            "perceived_loss_of_control",
+            "anxiety_control",
+            "concentration",
+            "avoidance",
+            "physical_symptoms",
+            "irritability",
+            "loss_of_control",
+            "craving",
+            "tolerance",
+            "withdrawal",
+            "salience",
+            "resource_investment",
+            "daily_functioning",
+            "social_problems",
+            "negative_consequences",
+            "trauma_experience",
+            "negative_self-image",
+            "emotional_regulation",
+            "irrational_beliefs",
+            "coping",
+            "lifestyle",
+            "family_history",
+            "underlying_physical_condition",
+            "history_of_mental_illness",
+            "stressful_event",
+            "social_support",
+            "social_resources",
+            "reward_sensitivity",
+            "self_management",
+            "social_norms",
+            "accepting_attitude",
+            "opportunity"
+          ]
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "factor_id": {
+          "type": "string",
+          "enum": [
+            "intervention_factor",
+            "symptom_change",
+            "symptom_factor",
+            "risk_factor"
+          ]
+        },
+        "temporal_stage_required": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "theory_construct",
+        "observation_focus",
+        "distinction_focus",
+        "scope_limits",
+        "source_ids",
+        "mapping_status",
+        "rules",
+        "label_characteristics",
+        "attribution_rules",
+        "judgment_paths",
+        "label_id",
+        "name",
+        "factor_id",
+        "temporal_stage_required"
+      ],
+      "additionalProperties": false
+    },
+    "referenceCard": {
+      "type": "object",
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "enum": [
+            "MI_TIP35",
+            "CBT_TIP34",
+            "ACT_ACBS",
+            "WHO_STRESS",
+            "NIMH_DEP",
+            "NIMH_GAD",
+            "NIMH_PANIC",
+            "NIMH_SOCIAL",
+            "NIMH_PTSD",
+            "NIAAA_AUD",
+            "WHO_GAMBLING",
+            "WHO_DETERMINANTS",
+            "BACP_TIMING_2015",
+            "BACP_ETHICS_2018",
+            "KIM_INTERVIEW_2024",
+            "DSM5TR_2022"
+          ]
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "organization": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string",
+          "minLength": 1
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_summary": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_limitations": {
+          "type": "string",
+          "minLength": 1
+        },
+        "access_status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_role": {
+          "type": "string",
+          "minLength": 1
+        },
+        "checked_on": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "source_id",
+        "title",
+        "organization",
+        "url",
+        "locator",
+        "source_summary",
+        "source_limitations",
+        "access_status",
+        "source_role",
+        "checked_on"
+      ],
+      "additionalProperties": false
+    },
+    "characteristics": {
+      "type": "object",
+      "properties": {
+        "operational_definition": {
+          "type": "string",
+          "minLength": 1
+        },
+        "inclusion_cues": {
+          "type": "string",
+          "minLength": 1
+        },
+        "exclusion_cues": {
+          "type": "string",
+          "minLength": 1
+        },
+        "speaker_context": {
+          "type": "string",
+          "minLength": 1
+        },
+        "adjacent_labels": {
+          "type": "string",
+          "minLength": 1
+        },
+        "domain_scope": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "operational_definition",
+        "inclusion_cues",
+        "exclusion_cues",
+        "speaker_context",
+        "adjacent_labels",
+        "domain_scope"
+      ],
+      "additionalProperties": false
+    },
+    "rule": {
+      "type": "object",
+      "properties": {
+        "rule_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "ADJ",
+            "ATTR",
+            "CTX",
+            "DEF",
+            "DOMAIN",
+            "EXC",
+            "INC",
+            "PATH",
+            "SCOPE",
+            "THEORY"
+          ]
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "rule_id",
+        "kind",
+        "text"
+      ],
+      "additionalProperties": false
+    },
+    "attribution": {
+      "type": "object",
+      "properties": {
+        "rule_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "utterance_functions": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "enum": [
+              "direct_report",
+              "explicit_confirmation",
+              "general_explanation",
+              "hypothesis",
+              "mixed",
+              "other",
+              "question",
+              "restatement"
+            ]
+          },
+          "uniqueItems": true
+        },
+        "attribution_policy": {
+          "type": "string",
+          "enum": [
+            "not_applicable",
+            "not_permitted",
+            "permitted",
+            "rule_boundary"
+          ]
+        },
+        "condition": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "rule_id",
+        "utterance_functions",
+        "attribution_policy",
+        "condition"
+      ],
+      "additionalProperties": false
+    },
+    "path": {
+      "type": "object",
+      "properties": {
+        "path_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "subfunction": {
+          "type": "string",
+          "minLength": 1
+        },
+        "path_type": {
+          "type": "string",
+          "enum": [
+            "full_definition",
+            "independent_sufficient"
+          ]
+        },
+        "mandatory_conditions": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sufficient_conditions": {
+          "type": "string",
+          "minLength": 1
+        },
+        "exclusion_conditions": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "enum": [
+              "MI_TIP35",
+              "CBT_TIP34",
+              "ACT_ACBS",
+              "WHO_STRESS",
+              "NIMH_DEP",
+              "NIMH_GAD",
+              "NIMH_PANIC",
+              "NIMH_SOCIAL",
+              "NIMH_PTSD",
+              "NIAAA_AUD",
+              "WHO_GAMBLING",
+              "WHO_DETERMINANTS",
+              "BACP_TIMING_2015",
+              "BACP_ETHICS_2018",
+              "KIM_INTERVIEW_2024",
+              "DSM5TR_2022"
+            ]
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "path_id",
+        "subfunction",
+        "path_type",
+        "mandatory_conditions",
+        "sufficient_conditions",
+        "exclusion_conditions",
+        "source_ids"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

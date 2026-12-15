@@ -1,0 +1,74 @@
+{
+  "items": [
+    {
+      "audit_id": "000000000000000000000002",
+      "processing_status": "ok",
+      "semantic_verdict": "not_applicable",
+      "evidence_sufficiency": "sufficient",
+      "dimensions": {
+        "concept_fit": {
+          "rating": "not_supported"
+        },
+        "evidence_grounding": {
+          "rating": "supported"
+        },
+        "context_alignment": {
+          "rating": "supported"
+        },
+        "concept_distinction": {
+          "rating": "supported"
+        }
+      },
+      "perspectives": {
+        "theory": {
+          "verdict": "not_applicable",
+          "rationale": "상담의 운영 조건을 정하는 발화가 아니다."
+        },
+        "label_characteristics": {
+          "verdict": "not_applicable",
+          "rationale": "T1의 독서 모임을 가리키며 상담 외 일상 일정의 단순 언급에 해당한다."
+        }
+      },
+      "concise_rationale": "T2는 독서 모임 시간을 알려 준다. 상담 시간을 조율하는 기능이 없다.",
+      "evidence_turn_ids": [
+        "T1",
+        "T2"
+      ]
+    },
+    {
+      "audit_id": "000000000000000000000004",
+      "processing_status": "ok",
+      "semantic_verdict": "applicable",
+      "evidence_sufficiency": "sufficient",
+      "dimensions": {
+        "concept_fit": {
+          "rating": "supported"
+        },
+        "evidence_grounding": {
+          "rating": "supported"
+        },
+        "context_alignment": {
+          "rating": "supported"
+        },
+        "concept_distinction": {
+          "rating": "supported"
+        }
+      },
+      "perspectives": {
+        "theory": {
+          "verdict": "applicable",
+          "rationale": "상담 시점을 함께 조율하는 대화에 해당한다."
+        },
+        "label_characteristics": {
+          "verdict": "applicable",
+          "rationale": "T3에서 다음 상담이 명시되었고 T4는 내담자가 올 수 있는 시간을 제시한다. 연구 기준상 최종 예약 확정은 필요하지 않다."
+        }
+      },
+      "concise_rationale": "T4는 다음 상담에 가능한 시간을 답하므로 일정 협의에 해당한다.",
+      "evidence_turn_ids": [
+        "T3",
+        "T4"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "name": "SCU-CLAF",
+  "edition": "prompts-only",
+  "version": "0.1",
+  "prepared_on": "2026-12-15",
+  "scope": "initial_judgment",
+  "source_rubric": "integrated_theory_characteristics_20261016_v2_4",
+  "source_prompt_hash": "8cd25e435dc70311f8f461c532ecccdaee832bff9ed179e3a33cb37ca63f1b05",
+  "source_schema_version": "integrated-gold-judge-prompts-v2.3",
+  "response_profiles": [
+    "basic",
+    "full"
+  ],
+  "input_schema_origin": "publication_documentation",
+  "examples": "synthetic_dialogue_and_illustrative_response",
+  "counts": {
+    "labels_total": 64,
+    "assessed": 60,
+    "excluded": 4,
+    "linked_references": 16
+  },
+  "excluded_labels": [
+    {
+      "label_id": "derealization",
+      "name": "비현실감",
+      "reason": "unmapped"
+    },
+    {
+      "label_id": "lying",
+      "name": "거짓말",
+      "reason": "unmapped"
+    },
+    {
+      "label_id": "unrealistic_recovery_expectations",
+      "name": "비현실적 회복 기대",
+      "reason": "unmapped"
+    },
+    {
+      "label_id": "external_attribution",
+      "name": "외부귀인",
+      "reason": "unmapped"
+    }
+  ],
+  "file_sha256": {
+    "CHANGELOG.md": "144389199474abf5cfe9bb00ab36ea45eff959bb59cdc2bf360eafe76e5ac793",
+    "README.md": "231305c8e8514c7248c4dc9f4b2e59a58c59628b74ae67c7163fb91ee37cbe6f",
+    "docs/PROMPT_GUIDE.md": "836398994de107a29ce2ace90360ef4af2f6893197941e2710ec83aad98e812a",
+    "docs/judge_change.md": "0902ee57cae26ca40dbf3a9938f7ab009188de1efa1ab0989ab14793440e1aa0",
+    "docs/judge_intervention.md": "1fd40f097a3856b5725192df9dee467b085f61b480b3c5c45af6f8b9e23109de",
+    "docs/judge_risk.md": "43d3e4ba6d7ccc8841e2f16f1842829e41650c47daa3a3b81aa4b29f1ef3b401",
+    "docs/judge_symptom.md": "7c3889ee275f8c5bc72f7422d412f7f5c194aac48855b2a46da8de8a4ca047a9",
+    "docs/judgment_method.md": "f2d5fe08fe9d4e738353f6757ee87efc5c041cda84da44b158bd6176a2118839",
+    "docs/references.md": "ca0e88127fb5f3aff17449f20053f41353c9a66aa2139ecab9b19cdd06b18c29",
+    "prompts/full/output_schema.json": "43fb0de2b69e68cf3a9b3b49c066fe653ec8c2befaaa06df6fb5f8e1cc3fc802",
+    "prompts/full/system.txt": "afad15a2549d5f216d5313a8298bc11f09fe8eb2b313ee482d2850847fad1b38",
+    "prompts/full/user_template.txt": "dd5546269da77ee60c6f6737468662739d5f1a1d35b59620f64365d6f8488196",
+    "prompts/input_example.json": "eb40719fa8e115a3a985008164aebec7563c0759654f530075706e0bf7223ec3",
+    "prompts/input_schema.json": "e1ad3115f0fe997ba98d548db214e8f576a954ac12a99c8aa2e61f5dcf69b5b3",
+    "prompts/label_cards.json": "57849659c3f99246c6808b593d1a5f700e671d41558a481b4a4d24986e000e57",
+    "prompts/output_example.json": "4287bb8d4a04bd6dd0f2d1a640e7e3044dc3c61f63e8feff049b2ec4660a15d6",
+    "prompts/output_schema.json": "011ea081bacb144d3d65fdd6086afd86211e8b55bab30616b57e80196c216eea",
+    "prompts/prompt_json_suffix.txt": "2d7d3acf0938e663590b7a7d3892eb61f49292c18d17a61b036be8e89d8837ee",
+    "prompts/reference_cards.json": "c3ef442f910762b425b9095027313be9cd4f8210f1c700d27c021b399e632a99",
+    "prompts/system.txt": "dbd198c2aff793453fa438f6978207ac1691614730f55d73013d9134be141d68",
+    "prompts/user_example.txt": "cce34c4743ca14a4ea8d20043aba1a523dea13afca220e67c659ccb4fcd851a0",
+    "prompts/user_template.txt": "ea126a1601305f17a8c1cd1d797799124b71123c72af4f1b49ea25d9d3ca4980"
+  }
+}

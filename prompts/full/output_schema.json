@@ -1,0 +1,851 @@
+{
+  "type": "object",
+  "properties": {
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "audit_id": {
+            "type": "string"
+          },
+          "processing_status": {
+            "type": "string",
+            "enum": [
+              "ok",
+              "input_invalid"
+            ]
+          },
+          "semantic_verdict": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "applicable",
+              "not_applicable",
+              "rule_dependent",
+              "undetermined",
+              null
+            ]
+          },
+          "evidence_sufficiency": {
+            "type": "string",
+            "enum": [
+              "sufficient",
+              "insufficient"
+            ]
+          },
+          "dimensions": {
+            "type": "object",
+            "properties": {
+              "concept_fit": {
+                "type": "object",
+                "properties": {
+                  "rating": {
+                    "type": "string",
+                    "enum": [
+                      "supported",
+                      "partial",
+                      "not_supported",
+                      "undetermined"
+                    ]
+                  },
+                  "rationale": {
+                    "type": "string"
+                  },
+                  "source_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "evidence_turn_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "required": [
+                  "rating",
+                  "rationale",
+                  "source_ids",
+                  "evidence_turn_ids"
+                ],
+                "additionalProperties": false
+              },
+              "evidence_grounding": {
+                "type": "object",
+                "properties": {
+                  "rating": {
+                    "type": "string",
+                    "enum": [
+                      "supported",
+                      "partial",
+                      "not_supported",
+                      "undetermined"
+                    ]
+                  },
+                  "rationale": {
+                    "type": "string"
+                  },
+                  "source_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "evidence_turn_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "required": [
+                  "rating",
+                  "rationale",
+                  "source_ids",
+                  "evidence_turn_ids"
+                ],
+                "additionalProperties": false
+              },
+              "context_alignment": {
+                "type": "object",
+                "properties": {
+                  "rating": {
+                    "type": "string",
+                    "enum": [
+                      "supported",
+                      "partial",
+                      "not_supported",
+                      "undetermined"
+                    ]
+                  },
+                  "rationale": {
+                    "type": "string"
+                  },
+                  "source_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "evidence_turn_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "required": [
+                  "rating",
+                  "rationale",
+                  "source_ids",
+                  "evidence_turn_ids"
+                ],
+                "additionalProperties": false
+              },
+              "concept_distinction": {
+                "type": "object",
+                "properties": {
+                  "rating": {
+                    "type": "string",
+                    "enum": [
+                      "supported",
+                      "partial",
+                      "not_supported",
+                      "undetermined"
+                    ]
+                  },
+                  "rationale": {
+                    "type": "string"
+                  },
+                  "source_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "evidence_turn_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "required": [
+                  "rating",
+                  "rationale",
+                  "source_ids",
+                  "evidence_turn_ids"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "concept_fit",
+              "evidence_grounding",
+              "context_alignment",
+              "concept_distinction"
+            ],
+            "additionalProperties": false
+          },
+          "perspectives": {
+            "type": "object",
+            "properties": {
+              "theory": {
+                "type": "object",
+                "properties": {
+                  "verdict": {
+                    "type": "string",
+                    "enum": [
+                      "applicable",
+                      "not_applicable",
+                      "rule_dependent",
+                      "undetermined"
+                    ]
+                  },
+                  "rationale": {
+                    "type": "string"
+                  },
+                  "rule_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "evidence_turn_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "source_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "required": [
+                  "verdict",
+                  "rationale",
+                  "rule_ids",
+                  "evidence_turn_ids",
+                  "source_ids"
+                ],
+                "additionalProperties": false
+              },
+              "label_characteristics": {
+                "type": "object",
+                "properties": {
+                  "verdict": {
+                    "type": "string",
+                    "enum": [
+                      "applicable",
+                      "not_applicable",
+                      "rule_dependent",
+                      "undetermined"
+                    ]
+                  },
+                  "rationale": {
+                    "type": "string"
+                  },
+                  "rule_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "evidence_turn_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "required": [
+                  "verdict",
+                  "rationale",
+                  "rule_ids",
+                  "evidence_turn_ids"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "theory",
+              "label_characteristics"
+            ],
+            "additionalProperties": false
+          },
+          "perspective_relation": {
+            "type": "object",
+            "properties": {
+              "status": {
+                "type": "string",
+                "enum": [
+                  "aligned",
+                  "scope_conflict",
+                  "insufficient_basis"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "status",
+              "rationale"
+            ],
+            "additionalProperties": false
+          },
+          "reference_assessment": {
+            "type": "object",
+            "properties": {
+              "status": {
+                "type": "string",
+                "enum": [
+                  "covered",
+                  "scope_gap",
+                  "link_uncertain",
+                  "scope_gap_and_link_uncertain",
+                  "not_assessed"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "source_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "status",
+              "rationale",
+              "source_ids"
+            ],
+            "additionalProperties": false
+          },
+          "criterion_conflict": {
+            "type": "object",
+            "properties": {
+              "status": {
+                "type": "string",
+                "enum": [
+                  "identified",
+                  "not_identified"
+                ]
+              },
+              "theory_statement": {
+                "type": "string"
+              },
+              "operational_condition": {
+                "type": "string"
+              },
+              "explanation": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "status",
+              "theory_statement",
+              "operational_condition",
+              "explanation"
+            ],
+            "additionalProperties": false
+          },
+          "temporal_stage": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "event_time": {
+                    "type": "string",
+                    "enum": [
+                      "past",
+                      "current",
+                      "future",
+                      "unknown"
+                    ]
+                  },
+                  "action_stage": {
+                    "type": "string",
+                    "enum": [
+                      "hope",
+                      "specific_plan",
+                      "acceptance",
+                      "attempt",
+                      "execution",
+                      "not_applicable",
+                      "unknown"
+                    ]
+                  },
+                  "change_basis": {
+                    "type": "string"
+                  },
+                  "effect_status": {
+                    "type": "string",
+                    "enum": [
+                      "actual_improvement_reported",
+                      "no_improvement_or_worsening_reported",
+                      "not_reported",
+                      "unknown"
+                    ]
+                  },
+                  "evidence_turn_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "required": [
+                  "event_time",
+                  "action_stage",
+                  "change_basis",
+                  "effect_status",
+                  "evidence_turn_ids"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "decision_reasons": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "code": {
+                  "type": "string",
+                  "enum": [
+                    "definition_met",
+                    "definition_not_met",
+                    "subject_role_mismatch",
+                    "temporal_stage_mismatch",
+                    "negation_hypothesis_question",
+                    "adjacent_label_boundary",
+                    "insufficient_context",
+                    "insufficient_theory_basis",
+                    "theory_definition_conflict",
+                    "operational_scope_boundary",
+                    "reference_scope_gap",
+                    "reference_link_uncertain"
+                  ]
+                },
+                "rationale": {
+                  "type": "string"
+                },
+                "evidence_turn_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "rule_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": [
+                "code",
+                "rationale",
+                "evidence_turn_ids",
+                "rule_ids"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "source_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "matched_rule_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "supporting_evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "turn_id": {
+                  "type": "string"
+                },
+                "quote": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "turn_id",
+                "quote"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "contrary_evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "turn_id": {
+                  "type": "string"
+                },
+                "quote": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "turn_id",
+                "quote"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "context_links": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "turn_id": {
+                  "type": "string"
+                },
+                "quote": {
+                  "type": "string"
+                },
+                "relation": {
+                  "type": "string"
+                },
+                "relation_type": {
+                  "type": "string",
+                  "enum": [
+                    "ellipsis_resolution",
+                    "same_event_continuation",
+                    "response_meaning",
+                    "future_clarification"
+                  ]
+                },
+                "judgment_role": {
+                  "type": "string",
+                  "enum": [
+                    "meaning_resolution",
+                    "condition_support",
+                    "condition_contradiction",
+                    "limitation_only"
+                  ]
+                }
+              },
+              "required": [
+                "turn_id",
+                "quote",
+                "relation",
+                "relation_type",
+                "judgment_role"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "future_evidence_turn_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "concise_rationale": {
+            "type": "string"
+          },
+          "unresolved_points": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "experiencer_role": {
+            "type": "string",
+            "enum": [
+              "client",
+              "counselor",
+              "third_party",
+              "generic",
+              "unclear",
+              "not_applicable"
+            ]
+          },
+          "experiencer_rationale": {
+            "type": "string"
+          },
+          "experiencer_evidence_turn_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "utterance_attribution": {
+            "type": "object",
+            "properties": {
+              "function": {
+                "type": "string",
+                "enum": [
+                  "direct_report",
+                  "explicit_confirmation",
+                  "restatement",
+                  "question",
+                  "hypothesis",
+                  "general_explanation",
+                  "mixed",
+                  "other"
+                ]
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "permitted",
+                  "not_permitted",
+                  "rule_boundary",
+                  "insufficient_context",
+                  "not_applicable"
+                ]
+              },
+              "rule_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "current_evidence_turn_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "context_evidence_turn_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "function",
+              "status",
+              "rule_ids",
+              "rationale",
+              "current_evidence_turn_ids",
+              "context_evidence_turn_ids"
+            ],
+            "additionalProperties": false
+          },
+          "judgment_basis": {
+            "type": "object",
+            "properties": {
+              "path_id": {
+                "type": "string"
+              },
+              "subfunction": {
+                "type": "string"
+              },
+              "mandatory_conditions_status": {
+                "type": "string",
+                "enum": [
+                  "met",
+                  "not_met",
+                  "unclear",
+                  "not_applicable"
+                ]
+              },
+              "sufficient_conditions_status": {
+                "type": "string",
+                "enum": [
+                  "met",
+                  "not_met",
+                  "unclear",
+                  "not_applicable"
+                ]
+              },
+              "exclusion_status": {
+                "type": "string",
+                "enum": [
+                  "none_applies",
+                  "applies",
+                  "unclear"
+                ]
+              },
+              "rule_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "evidence_turn_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "source_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "alternative_path_assessments": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "path_id": {
+                      "type": "string"
+                    },
+                    "status": {
+                      "type": "string",
+                      "enum": [
+                        "met",
+                        "not_met",
+                        "unclear"
+                      ]
+                    },
+                    "theory_verdict": {
+                      "type": "string",
+                      "enum": [
+                        "applicable",
+                        "not_applicable",
+                        "rule_dependent",
+                        "undetermined"
+                      ]
+                    },
+                    "rationale": {
+                      "type": "string"
+                    },
+                    "evidence_turn_ids": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "source_ids": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "reference_status": {
+                      "type": "string",
+                      "enum": [
+                        "covered",
+                        "scope_gap",
+                        "link_uncertain",
+                        "scope_gap_and_link_uncertain",
+                        "not_assessed"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "path_id",
+                    "status",
+                    "theory_verdict",
+                    "rationale",
+                    "evidence_turn_ids",
+                    "source_ids",
+                    "reference_status"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            },
+            "required": [
+              "path_id",
+              "subfunction",
+              "mandatory_conditions_status",
+              "sufficient_conditions_status",
+              "exclusion_status",
+              "rule_ids",
+              "evidence_turn_ids",
+              "source_ids",
+              "rationale",
+              "alternative_path_assessments"
+            ],
+            "additionalProperties": false
+          },
+          "other_function_limitations": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "subfunction": {
+                  "type": "string"
+                },
+                "limitation": {
+                  "type": "string"
+                },
+                "source_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": [
+                "subfunction",
+                "limitation",
+                "source_ids"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "audit_id",
+          "processing_status",
+          "semantic_verdict",
+          "evidence_sufficiency",
+          "dimensions",
+          "perspectives",
+          "perspective_relation",
+          "reference_assessment",
+          "criterion_conflict",
+          "temporal_stage",
+          "decision_reasons",
+          "source_ids",
+          "matched_rule_ids",
+          "supporting_evidence",
+          "contrary_evidence",
+          "context_links",
+          "future_evidence_turn_ids",
+          "concise_rationale",
+          "unresolved_points",
+          "experiencer_role",
+          "experiencer_rationale",
+          "experiencer_evidence_turn_ids",
+          "utterance_attribution",
+          "judgment_basis",
+          "other_function_limitations"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "items"
+  ],
+  "additionalProperties": false
+}

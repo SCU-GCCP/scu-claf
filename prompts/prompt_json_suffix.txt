@@ -1,0 +1,3 @@
+[JSON response contract: prompt-json-2.2.2]
+Return exactly one JSON object satisfying the JSON Schema below. Do not include Markdown fences, introductory text, or text after the JSON. Include every required field; preserve all verdict enums and requested audit IDs. Use null only where the schema permits it. The schema describes response structure; the preceding judgment criteria and the requested targets remain authoritative. The complete original schema and judgment rules are validated locally.
+{{OUTPUT_SCHEMA_JSON}}
