@@ -7,6 +7,15 @@
 > **“목요일 오후 세 시요.”**  
 > 독서 모임 시간을 알려 주는 답이라면 ‘구조화’에 해당하지 않는다. 다음 상담에 올 수 있는 시간을 조율하는 답이라면 이 연구에서는 ‘구조화’에 해당한다. [같은 말이 다른 판정을 받는 이유](docs/PROMPT_GUIDE.md#example)를 살펴보자.
 
+## 원본 데이터셋과 연구 범위
+
+본 연구는 한국지능정보사회진흥원(NIA)의 2024년 사업 결과물인 [AI Hub 「심리상담 데이터」](https://www.aihub.or.kr/aihubdata/data/view.do?currMenu=115&dataSetSn=71806&topMenu=100)를 활용했다. 이 데이터셋은 우울증·불안장애·중독·일반군의 상담 음성(MP3), 전사문(TXT), 회기별 라벨링 자료(JSON)로 구성된다.
+
+- **AI Hub 전체 자료**　공식 구축 통계는 원천데이터 1,661건, 라벨링 데이터 465,474건이다.
+- **본 연구의 심사 대상**　연구문제 2에서는 28회기에서 선정한 발화–라벨 쌍 6,828개를 두 LLM 평가자가 각각 검토했다. 한 발화에 후보 라벨이 두 개라면 두 쌍으로 센다.
+
+[집단별 규모와 원본 라벨 활용 방법](docs/PROMPT_GUIDE.md#dataset) · [AI Hub 데이터 이용정책](https://www.aihub.or.kr/intrcn/guid/usagepolicy.do?currMenu=151&topMenu=105)
+
 ## 어디서 시작할까?
 
 | 확인하려는 내용 | 읽을 자료 |
@@ -17,6 +26,8 @@
 | 모델에 전달하는 문구와 자료 구조 | [시스템 지시문](prompts/system.txt) · [사용자 템플릿](prompts/user_template.txt) · [자료 구성표](docs/PROMPT_GUIDE.md#files) |
 | 대화와 기준을 함께 넣은 예시 | [입력 JSON](prompts/input_example.json) · [완성된 사용자 메시지](prompts/user_example.txt) · [설명용 응답](prompts/output_example.json) |
 | 판정 기준과 공개 파일의 버전 | [변경 이력](CHANGELOG.md) · [파일별 SHA-256](manifest.json) |
+
+<a id="labels"></a>
 
 ## 요인별 판정 기준
 

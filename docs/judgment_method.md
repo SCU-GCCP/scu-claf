@@ -1,6 +1,6 @@
 # 판정 방법과 연구 조건
 
-[첫 화면](../README.md) · [설명서](PROMPT_GUIDE.md) · [자료별 버전](../CHANGELOG.md)
+[첫 화면](../README.md) · [원본 데이터셋](PROMPT_GUIDE.md#dataset) · [설명서](PROMPT_GUIDE.md) · [자료별 버전](../CHANGELOG.md)
 
 ## 1. 무엇을 판정했는가?
 
